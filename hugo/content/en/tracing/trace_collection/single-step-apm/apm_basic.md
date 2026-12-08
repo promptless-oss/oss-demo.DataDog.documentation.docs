@@ -22,7 +22,7 @@ APM Basic is part of [Single Step Instrumentation][1] (SSI) on Kubernetes. When 
 
 ## Requirements
 
-- Datadog Cluster Agent v7.XX or later, with the [Admission Controller][2] enabled.
+- Datadog Cluster Agent v7.86.0 or later, with the [Admission Controller][2] enabled.
 
 ## Configure the Cluster Agent
 
