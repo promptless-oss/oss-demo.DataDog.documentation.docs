@@ -101,7 +101,7 @@ DD_SERVICE=<YOUR_AGENT_SERVICE_NAME> ddtrace-run <YOUR_APP_STARTUP_COMMAND>
 
 `DD_LLMOBS_ML_APP`
 : optional - _string_
-<br />**Deprecated** in `ddtrace` `<DDTRACE_VERSION>` and scheduled for removal in `ddtrace` 5.0.0: Use `DD_SERVICE` instead. When set, this value takes precedence over `DD_SERVICE` as the agent service name.
+<br />**Deprecated** in `ddtrace` `4.13.0` and scheduled for removal in `ddtrace` 5.0.0: Use `DD_SERVICE` instead. When set, this value takes precedence over `DD_SERVICE` as the agent service name.
 
 `DD_LLMOBS_AGENTLESS_ENABLED`
 : optional - _integer or string_ - **default**: `false`
@@ -272,7 +272,7 @@ LLMObs.enable(
 )
 {{< /code-block >}}
 
-**Note**: The `agent_service` parameter requires `ddtrace` `<DDTRACE_VERSION>` or later. On earlier versions, use `ml_app`.
+**Note**: The `agent_service` parameter requires `ddtrace` `4.13.0` or later. On earlier versions, use `ml_app`.
 
 ##### Parameters
 
@@ -282,7 +282,7 @@ LLMObs.enable(
 
 `ml_app`
 : optional - _string_
-<br />**Deprecated** in `ddtrace` `<DDTRACE_VERSION>` and scheduled for removal in `ddtrace` 5.0.0: Use `agent_service` instead. If both are set, `agent_service` takes precedence.
+<br />**Deprecated** in `ddtrace` `4.13.0` and scheduled for removal in `ddtrace` 5.0.0: Use `agent_service` instead. If both are set, `agent_service` takes precedence.
 
 `integrations_enabled` - **default**: `true`
 : optional - _boolean_
@@ -800,7 +800,7 @@ To trace an LLM call, use the function decorator `ddtrace.llmobs.decorators.llm(
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -1002,7 +1002,7 @@ To trace a workflow span, use the function decorator `ddtrace.llmobs.decorators.
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -1139,7 +1139,7 @@ To trace an agent execution, use the function decorator `ddtrace.llmobs.decorato
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -1256,7 +1256,7 @@ To trace a tool call, use the function decorator `ddtrace.llmobs.decorators.tool
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -1375,7 +1375,7 @@ To trace a task span, use the function decorator `LLMObs.task()`.
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -1504,7 +1504,7 @@ To trace an embedding operation, use the function decorator `LLMObs.embedding()`
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -1638,7 +1638,7 @@ To trace a retrieval span, use the function decorator `ddtrace.llmobs.decorators
 
 `agent_service`
 : optional - _string_
-<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br/>The name of the agent service that the operation belongs to. See [Tracing multiple applications](#tracing-multiple-applications) for more information. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_
@@ -3282,7 +3282,7 @@ The `LLMObs.submit_evaluation()` method accepts the following arguments:
 
 `agent_service`
 : optional - _string_
-<br />The name of the agent service that the evaluation belongs to. If not provided, this defaults to the value of `ml_app`, then the agent service configured in `LLMObs.enable()` or `DD_LLMOBS_ML_APP`, then `DD_SERVICE`. Requires `ddtrace` `<DDTRACE_VERSION>` or later.
+<br />The name of the agent service that the evaluation belongs to. If not provided, this defaults to the value of `ml_app`, then the agent service configured in `LLMObs.enable()` or `DD_LLMOBS_ML_APP`, then `DD_SERVICE`. Requires `ddtrace` `4.13.0` or later.
 
 `ml_app`
 : optional - _string_

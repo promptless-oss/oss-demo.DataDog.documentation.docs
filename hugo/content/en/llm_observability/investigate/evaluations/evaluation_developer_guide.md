@@ -285,7 +285,7 @@ Use `LLMObs.publish_evaluator()` to push a locally-defined `LLMJudge` configurat
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
 | `evaluator` | `LLMJudge` | Yes | The `LLMJudge` instance to publish. |
-| `agent_service` | `str` | Yes, unless `ml_app` is set | The agent service that the evaluator applies to. Requires `ddtrace` `<DDTRACE_VERSION>` or later. |
+| `agent_service` | `str` | Yes, unless `ml_app` is set | The agent service that the evaluator applies to. Requires `ddtrace` `4.13.0` or later. |
 | `ml_app` | `str` | No | **Deprecated**: Use `agent_service` instead. If both are set, `agent_service` takes precedence. |
 | `eval_name` | `str` | No | The name to use for the evaluator in Datadog. If omitted, defaults to the `name` set on the `LLMJudge` instance. |
 | `variable_mapping` | `dict[str, str]` | No | Remaps variable names in `user_prompt` to Datadog span field paths in the published evaluator. |
