@@ -864,7 +864,7 @@ To ensure APM Stats are calculated on 100% of your traces before sampling, the <
 
 Datadog works best with [delta temporality metrics][13]. When the gateway runs several replicas, the gateway Service can spread the points of one cumulative metric series across different gateway pods. Each pod then computes deltas from only part of the series, which produces incorrect values. Converting cumulative metrics to delta on the DaemonSet Collector, before they reach the gateway, keeps the delta values correct.
 
-<div class="alert alert-info">This behavior requires Datadog Agent version 7.XX.0 or later.</div>
+<div class="alert alert-info">This behavior requires Datadog Agent version 7.86.0 or later.</div>
 
 The DaemonSet Collector adds the `cumulativetodelta` processor to its metrics pipelines when both of the following settings apply to its `otel-agent` container:
 
