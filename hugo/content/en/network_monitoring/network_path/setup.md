@@ -809,7 +809,7 @@ If your network restricts outbound traffic and you want source public IP resolut
 | `https://whatismyip.akamai.com` | Akamai |
 | `https://icanhazip.com` | Cloudflare |
 
-**Note**: Agent v7.86 and earlier also contact `https://ipinfo.io/ip` and `https://api.ipify.org`, and try the services in a different order.
+**Note**: Agent v7.85 and earlier also contact `https://ipinfo.io/ip` and `https://api.ipify.org`, and try the services in a different order.
 
 #### Disable source public IP resolution
 
