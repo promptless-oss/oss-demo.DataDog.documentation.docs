@@ -187,7 +187,7 @@ If the Agent fails to extract the SBOM from the container image, increase the Ag
 
 ## ECS task ID in events
 
-<!-- Writer: add the first Agent version that includes the ECS task ID after the change ships. -->
+Requires Agent 7.86.0 or later.
 
 Workload Protection events from containers in ECS tasks include the ECS task ID in the `container.ecs_task_id` attribute. Use it to find the task that a process belongs to, and to correlate activity across containers in the same task.
 
