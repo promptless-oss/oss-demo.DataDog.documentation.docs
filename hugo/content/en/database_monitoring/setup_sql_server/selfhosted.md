@@ -88,9 +88,7 @@ CREATE USER datadog FOR LOGIN datadog;
 
 Column statistics collection is optional and disabled by default. When enabled, the Agent collects the statistics SQL Server keeps for each column. These include row and sampling counts, modification counts, average length, and histogram steps. The Agent never collects column values: each histogram step includes only its row counts and whether its upper bound is `NULL`.
 
-<!-- TODO for the docs writer: add the minimum Agent version for `collect_column_statistics` after it is released. -->
-
-Column statistics collection requires SQL Server 2017 or later and `dbm: true` in the instance configuration.
+Column statistics collection requires Agent 7.86.0 or later, SQL Server 2017 or later, and `dbm: true` in the instance configuration.
 
 SQL Server treats statistics as table data, so the read-only `datadog` user can't read them directly. Instead, create a `datadog.column_statistics` procedure **in every database** you want statistics from. The procedure runs as its owner, so create it in a `datadog` schema owned by `dbo` and grant `EXECUTE` on it to the `datadog` user.
 
