@@ -172,7 +172,7 @@ Choose the tab that matches how you manage the Cluster Agent. Merge the example 
 
 #### Tag workloads with the owning team
 
-To attribute GPU usage to the team that owns each workload, tag Kueue workloads with labels from their pod templates. The owning team's label, such as `team`, is usually set on the job's pod template rather than on the Kueue Workload object. Starting with Cluster Agent version `<AGENT_VERSION>`, the Cluster Agent reads the labels and annotations on each pod set template of a Workload. The Agent then adds them as tags on that workload, using the same mappings that turn pod labels and annotations into tags.
+To attribute GPU usage to the team that owns each workload, tag Kueue workloads with labels from their pod templates. The owning team's label, such as `team`, is usually set on the job's pod template rather than on the Kueue Workload object. Starting with Cluster Agent version `7.86.0`, the Cluster Agent reads the labels and annotations on each pod set template of a Workload. The Agent then adds them as tags on that workload, using the same mappings that turn pod labels and annotations into tags.
 
 To tag workloads with a pod template label, map the label as a tag for pods. For example, to add the `team` label as a `team` tag, add the following to your Helm `datadog-values.yaml` file:
 
