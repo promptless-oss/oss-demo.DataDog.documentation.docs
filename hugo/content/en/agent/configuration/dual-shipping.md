@@ -58,7 +58,7 @@ DD_ADDITIONAL_ENDPOINTS='{\"https://app.{{< region-param key="dd_site">}}\": [\"
 
 <div class="alert alert-warning">Per-endpoint metric allowlists are experimental. The settings under <code>experimental.metrics_endpoint_routing</code> can change in a later Agent version without backward compatibility.</div>
 
-Requires Agent version >= `<AGENT_VERSION>`.
+Requires Agent version >= 7.86.0.
 
 By default, the Agent sends every metric to the primary endpoint and to each additional endpoint. To send only selected metrics to an endpoint, for example only SLO metrics to a second organization, define an allowlist for that endpoint under `experimental.metrics_endpoint_routing`. The allowlists apply to check and DogStatsD metrics, including distributions. They don't apply to service checks or events.
 
