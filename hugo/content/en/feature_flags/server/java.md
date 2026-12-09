@@ -414,7 +414,7 @@ Provider hooks run only when you evaluate flags through an OpenFeature client. I
 
 ### Record exposures in your own data store
 
-To record exposures in your own data store or analytics pipeline in addition to Datadog, register an `ExposureHook`. The hook receives every completed evaluation, along with the same exposure decision that the provider uses for Datadog. `ExposureHook` requires `dd-openfeature` version **X.Y.Z** or later.
+To record exposures in your own data store or analytics pipeline in addition to Datadog, register an `ExposureHook`. The hook receives every completed evaluation, along with the same exposure decision that the provider uses for Datadog. `ExposureHook` requires `dd-openfeature` version **1.68.0** or later.
 
 The following example copies each new exposure to a queue that a background thread writes to the data store. `ExposureRecord` stands for your own record type:
 
