@@ -772,7 +772,7 @@ To apply later changes, run `helm upgrade node-collector open-telemetry/opentele
 
 Datadog identifies each node by the hostname that its Collector reports. If `DD_HOSTNAME` isn't set and the cloud provider doesn't supply a hostname (Google Compute Engine and Azure do), the standalone DDOT Collector names the host `<NODE_NAME>-<CLUSTER_NAME>`. If the Collector finds no cluster name, the hostname is `<NODE_NAME>`.
 
-Beginning with Agent version X.Y.Z, the Collector resolves this hostname without querying the kubelet. Hostname resolution doesn't need kubelet API permissions or kubelet settings such as `DD_KUBERNETES_KUBELET_HOST`.
+Beginning with Agent version 7.86.0, the Collector resolves this hostname without querying the kubelet. Hostname resolution doesn't need kubelet API permissions or kubelet settings such as `DD_KUBERNETES_KUBELET_HOST`.
 
 - **`<NODE_NAME>`**: The Collector reads the node name from the first of these environment variables that is set: `K8S_NODE_NAME`, `DD_KUBERNETES_KUBELET_NODENAME`, or `OTEL_K8S_NODE_NAME`. The OpenTelemetry Operator sets `K8S_NODE_NAME`, and the OpenTelemetry Collector Helm chart sets `OTEL_K8S_NODE_NAME`. If none of these variables is set, the Collector gets the node name from the kubelet, unless `use_kubelet_collector` is `false` in the `dogtel` extension.
 - **`<CLUSTER_NAME>`**: The Collector uses the first cluster name it finds, in this order:
