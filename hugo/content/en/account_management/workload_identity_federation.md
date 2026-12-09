@@ -486,8 +486,8 @@ You can use a directive in the following settings:
 
 | Setting | Data | Requirements |
 |---|---|---|
-| `additional_endpoints` | Metrics, events, and service checks | Agent version [AGENT_VERSION_TBD] or later |
-| `logs_config.additional_endpoints` | Logs | Agent version [AGENT_VERSION_TBD] or later. Requires HTTP transport, for example `logs_config.force_use_http: true`. With TCP transport, the Agent skips the endpoint. |
+| `additional_endpoints` | Metrics, events, and service checks | Agent version 7.86.0 or later |
+| `logs_config.additional_endpoints` | Logs | Agent version 7.86.0 or later. Requires HTTP transport, for example `logs_config.force_use_http: true`. With TCP transport, the Agent skips the endpoint. |
 | `process_config.additional_endpoints` | Live Processes and network connections | Agent version [AGENT_VERSION_TBD] or later |
 
 **Example**: Dual ship metrics, logs, and Live Processes data to a second organization:
