@@ -360,7 +360,7 @@ When a workflow or app runs one of these actions, the runner:
 
 ### Prerequisites
 
-- An Agent-based runner on a Linux or Windows host. See [Set up a private action runner in the Datadog Agent][1]. Windows support requires Datadog Agent `<AGENT_VERSION>` or later.
+- An Agent-based runner on a Linux or Windows host. See [Set up a private action runner in the Datadog Agent][1]. Windows support requires Datadog Agent `7.86.0` or later.
 - The authored-script actions in the runner's actions allowlist. Datadog-authored script actions are not part of the default allowlist.
 
 ### Allow Datadog-authored script actions
