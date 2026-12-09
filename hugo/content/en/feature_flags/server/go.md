@@ -300,13 +300,13 @@ For each flag and subject, the provider remembers the last exposure it recorded.
 
 Provider hooks run only when you evaluate flags through an OpenFeature client. Register the Datadog provider directly with OpenFeature, as shown in the [Initialize the SDK](#initialize-the-sdk) section. Inside an OpenFeature `MultiProvider` or a custom provider wrapper, flags still evaluate. However, the provider logs a warning and records no exposures.
 
-<div class="alert alert-warning">Earlier versions of <code>dd-trace-go</code> attempted to send exposures from inside a <code>MultiProvider</code>. Starting with version <strong>X.Y.Z</strong>, the provider sends no exposures there. To keep sending exposures, register the Datadog provider directly.</div>
+<div class="alert alert-warning">Earlier versions of <code>dd-trace-go</code> attempted to send exposures from inside a <code>MultiProvider</code>. Starting with version <strong>2.12.0</strong>, the provider sends no exposures there. To keep sending exposures, register the Datadog provider directly.</div>
 
 To reject a flag result in an application `After` hook, return an error instead of panicking. When an `After` hook panics, OpenFeature still completes the evaluation hooks, so the provider can record an exposure for a result your application rejected.
 
 ### Record exposures in your own data store
 
-To record exposures in your own data store or analytics pipeline in addition to Datadog, register a hook created with `NewExposureHook`. The hook receives every completed evaluation, including errors, non-exposures, and repeats, along with the same exposure decision that the provider uses for Datadog. `NewExposureHook` requires `dd-trace-go` version **X.Y.Z** or later.
+To record exposures in your own data store or analytics pipeline in addition to Datadog, register a hook created with `NewExposureHook`. The hook receives every completed evaluation, including errors, non-exposures, and repeats, along with the same exposure decision that the provider uses for Datadog. `NewExposureHook` requires `dd-trace-go` version **2.12.0** or later.
 
 The following example copies each new exposure to a channel that a background goroutine writes to the data store. `exposureRecord` stands for your own record type:
 
