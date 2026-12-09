@@ -105,7 +105,7 @@ Enable Cloud Network Monitoring when you install the Agent, or later by editing 
 
 ### Enable during installation
 
-With Agent v7.XX.0 or later, add `DD_SYSTEM_PROBE_NETWORK_ENABLED=true` to the [Agent install script][4] command. The script writes `network_config.enabled: true` to `/etc/datadog-agent/system-probe.yaml` before it installs and starts the Agent, so no restart is needed:
+With Agent v7.86.0 or later, add `DD_SYSTEM_PROBE_NETWORK_ENABLED=true` to the [Agent install script][4] command. The script writes `network_config.enabled: true` to `/etc/datadog-agent/system-probe.yaml` before it installs and starts the Agent, so no restart is needed:
 
 ```shell
 DD_SYSTEM_PROBE_NETWORK_ENABLED=true DD_API_KEY=<DATADOG_API_KEY> DD_SITE="{{< region-param key="dd_site" >}}" bash -c "$(curl -L https://install.datadoghq.com/scripts/install_script_agent7.sh)"
@@ -211,7 +211,7 @@ Enable Cloud Network Monitoring for Windows hosts when you install the Agent, or
 
 ### Enable during installation
 
-With Agent v7.XX.0 or later, pass `DD_SYSTEM_PROBE_NETWORK_ENABLED=true` to the [`msiexec` command][1]. The installer writes `network_config.enabled: true` to `C:\ProgramData\Datadog\system-probe.yaml` before it starts the Agent services, so no restart is needed:
+With Agent v7.86.0 or later, pass `DD_SYSTEM_PROBE_NETWORK_ENABLED=true` to the [`msiexec` command][1]. The installer writes `network_config.enabled: true` to `C:\ProgramData\Datadog\system-probe.yaml` before it starts the Agent services, so no restart is needed:
 
 ```powershell
 $p = Start-Process -Wait -PassThru msiexec -ArgumentList '/qn /i "https://windows-agent.datadoghq.com/datadog-agent-7-latest.amd64.msi" /log C:\Windows\SystemTemp\install-datadog.log APIKEY="<DATADOG_API_KEY>" SITE="{{< region-param key="dd_site" >}}" DD_SYSTEM_PROBE_NETWORK_ENABLED=true'
