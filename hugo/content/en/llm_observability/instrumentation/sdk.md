@@ -858,7 +858,7 @@ To trace an agent execution, use the function decorator `ddtrace.llmobs.decorato
 
 `version`
 : optional - _string_
-<br/>The version of the agent, such as `v3`. The SDK sets this value as the `agent_version` tag on the agent span. Child spans of the agent don't receive the tag. Only the `agent()` decorator accepts `version`; other decorators ignore it and log a warning.
+<br/>The version of the agent, such as `v3`. The SDK sets this value as the `agent_version` tag on the agent span. Child spans of the agent don't receive the tag. Only the `agent()` decorator accepts `version`; other decorators ignore it and log a warning. Requires `ddtrace` `4.14.0` or later.
 {{% /collapse-content %}}
 
 #### Example
@@ -1431,7 +1431,7 @@ The `LLMObs.annotate()` method accepts the following arguments:
 
 `agent`
 : optional - _dictionary_
-<br />A dictionary with the form `{"version": "..."}` that declares the version of the agent the span represents. You can also import the `Agent` object from `ddtrace.llmobs` and pass it in as the `agent` argument. The SDK sets the version as the `agent_version` tag. **Note**: This argument only applies to agent spans.
+<br />A dictionary with the form `{"version": "..."}` that declares the version of the agent the span represents. You can also import the `Agent` object from `ddtrace.llmobs` and pass it in as the `agent` argument. The SDK sets the version as the `agent_version` tag. Requires `ddtrace` `4.14.0` or later. **Note**: This argument only applies to agent spans.
 
 {{% /collapse-content %}}
 
@@ -1931,7 +1931,7 @@ The `LLMObs.annotation_context()` method accepts the following arguments:
 
 `agent`
 : optional - _dictionary_
-<br />A dictionary with the form `{"version": "..."}` that declares the version of the agent running in the annotation context. You can also import the `Agent` object from `ddtrace.llmobs` and pass it in as the `agent` argument. The SDK sets the version as the `agent_version` tag on agent spans started within the context, including agent spans that auto-instrumented frameworks create. **Note**: Other span kinds in the context don't receive the tag.
+<br />A dictionary with the form `{"version": "..."}` that declares the version of the agent running in the annotation context. You can also import the `Agent` object from `ddtrace.llmobs` and pass it in as the `agent` argument. The SDK sets the version as the `agent_version` tag on agent spans started within the context, including agent spans that auto-instrumented frameworks create. Requires `ddtrace` `4.14.0` or later. **Note**: Other span kinds in the context don't receive the tag.
 
 {{% /collapse-content %}}
 
